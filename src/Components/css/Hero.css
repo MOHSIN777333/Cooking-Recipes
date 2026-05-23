@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;500;600;700&display=swap');
+
+*,
+*::before,
+*::after{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+.hero{
+  min-height:100vh;
+
+  background:
+  linear-gradient(
+    rgba(0,0,0,0.5),
+    rgba(0,0,0,0.5)
+  ),
+  url("/hero-1.webp");
+
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  padding:2rem;
+
+  color:#fff;
+}
+
+/* CONTENT */
+
+.hero-content{
+  width:100%;
+  max-width:900px;
+
+  text-align:center;
+}
+
+/* HEADING */
+
+.hero-content h1{
+  font-size:clamp(2.5rem,6vw,5rem);
+
+  line-height:1.1;
+
+  font-weight:700;
+
+  margin-bottom:1rem;
+}
+
+/* TEXT */
+
+.hero-content p{
+  font-size:clamp(1rem,2vw,1.3rem);
+
+  line-height:1.7;
+
+  color:rgba(255,255,255,0.8);
+
+  margin-bottom:2rem;
+}
+
+/* SEARCH */
+
+.hero-search{
+  width:100%;
+
+  max-width:700px;
+
+  margin:auto;
+
+  display:flex;
+  align-items:center;
+
+  gap:10px;
+
+  background:#fff;
+
+  border-radius:999px;
+
+  padding:0.8rem 1rem;
+}
+
+/* ICON */
+
+.search-icon{
+  color:#777;
+
+  flex-shrink:0;
+}
+
+/* INPUT */
+
+.hero-search input{
+  all:unset;
+
+  flex:1;
+
+  min-width:0;
+
+  color:#111;
+}
+
+/* BUTTON */
+
+.search-btn{
+  border:none;
+
+  padding:0.8rem 1.5rem;
+
+  border-radius:999px;
+
+  background:#012101;
+
+  color:#fff;
+
+  cursor:pointer;
+
+  flex-shrink:0;
+
+  transition:0.3s;
+}
+
+.search-btn:hover{
+  background:#023802;
+}
+
+/* MOBILE */
+
+@media (max-width:600px){
+
+  .hero-search{
+    flex-wrap:wrap;
+
+    border-radius:20px;
+  }
+
+  .search-btn{
+    width:100%;
+  }
+
+}

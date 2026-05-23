@@ -1,0 +1,330 @@
+[
+  {
+    "id": 1,
+    "title": "Chicken Biryani",
+    "category": "Dinner",
+    "difficulty": "Medium",
+    "prepTime": 20,
+    "cookTime": 45,
+    "servings": 4,
+    "rating": 4.8,
+    "image": "https://example.com/images/chicken-biryani.jpg",
+    "ingredients": [
+      "500g chicken",
+      "2 cups basmati rice",
+      "2 onions",
+      "2 tomatoes",
+      "1 cup yogurt",
+      "Biryani masala",
+      "Salt",
+      "Oil"
+    ],
+    "instructions": [
+      "Wash and soak rice for 20 minutes.",
+      "Fry onions until golden brown.",
+      "Cook chicken with spices and tomatoes.",
+      "Boil rice until 70% cooked.",
+      "Layer rice and chicken mixture.",
+      "Cook on low heat for 15 minutes."
+    ],
+    "tags": ["spicy", "pakistani", "rice"],
+    "nutrition": {
+      "calories": 550,
+      "protein": "28g",
+      "carbs": "60g",
+      "fat": "20g"
+    }
+  },
+  {
+    "id": 2,
+    "title": "Veggie Pasta",
+    "category": "Lunch",
+    "difficulty": "Easy",
+    "prepTime": 10,
+    "cookTime": 20,
+    "servings": 2,
+    "rating": 4.5,
+    "image": "https://example.com/images/veggie-pasta.jpg",
+    "ingredients": [
+      "200g pasta",
+      "1 bell pepper",
+      "1 onion",
+      "2 cloves garlic",
+      "Pasta sauce",
+      "Olive oil",
+      "Salt",
+      "Black pepper"
+    ],
+    "instructions": [
+      "Boil pasta according to package instructions.",
+      "Saute vegetables in olive oil.",
+      "Add pasta sauce and seasonings.",
+      "Mix cooked pasta with sauce.",
+      "Serve hot."
+    ],
+    "tags": ["vegetarian", "quick", "italian"],
+    "nutrition": {
+      "calories": 420,
+      "protein": "12g",
+      "carbs": "58g",
+      "fat": "14g"
+    }
+  },
+  {
+    "id": 3,
+    "title": "Chocolate Pancakes",
+    "category": "Breakfast",
+    "difficulty": "Easy",
+    "prepTime": 15,
+    "cookTime": 10,
+    "servings": 3,
+    "rating": 4.9,
+    "image": "https://example.com/images/chocolate-pancakes.jpg",
+    "ingredients": [
+      "1 cup flour",
+      "2 tbsp cocoa powder",
+      "1 egg",
+      "1 cup milk",
+      "2 tbsp sugar",
+      "Butter"
+    ],
+    "instructions": [
+      "Mix all dry ingredients.",
+      "Add milk and egg.",
+      "Whisk until smooth batter forms.",
+      "Cook pancakes on hot pan.",
+      "Serve with chocolate syrup."
+    ],
+    "tags": ["sweet", "breakfast", "dessert"],
+    "nutrition": {
+      "calories": 320,
+      "protein": "8g",
+      "carbs": "45g",
+      "fat": "12g"
+    }
+  },
+  {
+    "id": 4,
+    "title": "Grilled Fish",
+    "category": "Dinner",
+    "difficulty": "Medium",
+    "prepTime": 15,
+    "cookTime": 25,
+    "servings": 2,
+    "rating": 4.6,
+    "image": "https://example.com/images/grilled-fish.jpg",
+    "ingredients": [
+      "2 fish fillets",
+      "Lemon juice",
+      "Garlic paste",
+      "Black pepper",
+      "Salt",
+      "Olive oil"
+    ],
+    "instructions": [
+      "Marinate fish with spices.",
+      "Preheat grill.",
+      "Cook fish for 10 minutes each side.",
+      "Serve with lemon slices."
+    ],
+    "tags": ["healthy", "seafood", "grill"],
+    "nutrition": {
+      "calories": 290,
+      "protein": "30g",
+      "carbs": "5g",
+      "fat": "15g"
+    }
+  },
+  {
+    "id": 5,
+    "title": "Mango Smoothie",
+    "category": "Drinks",
+    "difficulty": "Easy",
+    "prepTime": 5,
+    "cookTime": 0,
+    "servings": 1,
+    "rating": 4.7,
+    "image": "https://example.com/images/mango-smoothie.jpg",
+    "ingredients": [
+      "1 mango",
+      "1 cup milk",
+      "2 tbsp sugar",
+      "Ice cubes"
+    ],
+    "instructions": [
+      "Peel and cut mango.",
+      "Add all ingredients to blender.",
+      "Blend until smooth.",
+      "Serve chilled."
+    ],
+    "tags": ["drink", "summer", "fruit"],
+    "nutrition": {
+      "calories": 180,
+      "protein": "4g",
+      "carbs": "35g",
+      "fat": "3g"
+    }
+  },
+  {
+    "id": 6,
+    "title": "Chicken Karahi",
+    "category": "Dinner",
+    "difficulty": "Medium",
+    "prepTime": 15,
+    "cookTime": 35,
+    "servings": 4,
+    "rating": 4.9,
+    "image": "https://example.com/images/chicken-karahi.jpg",
+    "ingredients": [
+      "500g chicken",
+      "3 tomatoes",
+      "2 green chilies",
+      "Garlic ginger paste",
+      "Black pepper",
+      "Oil",
+      "Salt"
+    ],
+    "instructions": [
+      "Heat oil in a pan.",
+      "Add chicken and cook until golden.",
+      "Add tomatoes and spices.",
+      "Cook until gravy thickens.",
+      "Garnish with coriander and serve."
+    ],
+    "tags": ["pakistani", "spicy", "traditional"],
+    "nutrition": {
+      "calories": 480,
+      "protein": "32g",
+      "carbs": "10g",
+      "fat": "30g"
+    }
+  },
+  {
+    "id": 7,
+    "title": "French Toast",
+    "category": "Breakfast",
+    "difficulty": "Easy",
+    "prepTime": 10,
+    "cookTime": 10,
+    "servings": 2,
+    "rating": 4.2,
+    "image": "https://example.com/images/french-toast.jpg",
+    "ingredients": [
+      "4 bread slices",
+      "2 eggs",
+      "1/2 cup milk",
+      "Sugar",
+      "Butter"
+    ],
+    "instructions": [
+      "Whisk eggs, milk, and sugar.",
+      "Dip bread slices into mixture.",
+      "Cook on buttered pan until golden.",
+      "Serve warm."
+    ],
+    "tags": ["quick", "sweet", "breakfast"],
+    "nutrition": {
+      "calories": 260,
+      "protein": "9g",
+      "carbs": "28g",
+      "fat": "12g"
+    }
+  },
+  {
+    "id": 8,
+    "title": "Shawarma Wrap",
+    "category": "Fast Food",
+    "difficulty": "Medium",
+    "prepTime": 20,
+    "cookTime": 15,
+    "servings": 2,
+    "rating": 4.7,
+    "image": "https://example.com/images/shawarma-wrap.jpg",
+    "ingredients": [
+      "Chicken strips",
+      "Tortilla wraps",
+      "Garlic sauce",
+      "Lettuce",
+      "Tomato",
+      "Onion"
+    ],
+    "instructions": [
+      "Cook chicken with spices.",
+      "Prepare vegetables.",
+      "Fill wraps with chicken and veggies.",
+      "Add garlic sauce and roll tightly."
+    ],
+    "tags": ["wrap", "street-food", "chicken"],
+    "nutrition": {
+      "calories": 410,
+      "protein": "24g",
+      "carbs": "35g",
+      "fat": "18g"
+    }
+  },
+  {
+    "id": 9,
+    "title": "Chocolate Cake",
+    "category": "Dessert",
+    "difficulty": "Hard",
+    "prepTime": 30,
+    "cookTime": 40,
+    "servings": 6,
+    "rating": 4.9,
+    "image": "https://example.com/images/chocolate-cake.jpg",
+    "ingredients": [
+      "2 cups flour",
+      "Cocoa powder",
+      "Sugar",
+      "Eggs",
+      "Milk",
+      "Butter"
+    ],
+    "instructions": [
+      "Mix dry ingredients.",
+      "Add wet ingredients and whisk.",
+      "Pour into baking pan.",
+      "Bake at 180°C for 40 minutes.",
+      "Cool and decorate."
+    ],
+    "tags": ["cake", "sweet", "baking"],
+    "nutrition": {
+      "calories": 620,
+      "protein": "7g",
+      "carbs": "80g",
+      "fat": "28g"
+    }
+  },
+  {
+    "id": 10,
+    "title": "Fried Rice",
+    "category": "Lunch",
+    "difficulty": "Easy",
+    "prepTime": 15,
+    "cookTime": 20,
+    "servings": 4,
+    "rating": 4.5,
+    "image": "https://example.com/images/fried-rice.jpg",
+    "ingredients": [
+      "2 cups boiled rice",
+      "Carrots",
+      "Capsicum",
+      "Soy sauce",
+      "Eggs",
+      "Chicken cubes"
+    ],
+    "instructions": [
+      "Cook vegetables in oil.",
+      "Add chicken and eggs.",
+      "Mix in boiled rice.",
+      "Add soy sauce and stir fry."
+    ],
+    "tags": ["rice", "asian", "quick"],
+    "nutrition": {
+      "calories": 390,
+      "protein": "15g",
+      "carbs": "50g",
+      "fat": "14g"
+    }
+  }
+]
